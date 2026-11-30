@@ -132,6 +132,6 @@ MIT for the code. Dataset content is under CC BY-NC-SA 4.0 (non-commercial, attr
 
 <div align="center">
 
-Built by **[Amisha](https://github.com/D0027)** · If this was useful, a ⭐ helps!
+Built by **[Deepak](https://github.com/D0027)** · If this was useful, a ⭐ helps!
 
 </div>
