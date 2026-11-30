@@ -1,0 +1,112 @@
+{
+  "baseline": {
+    "acc": 0.825569176882662,
+    "f1": 0.7596226330745784,
+    "acc_trusted": 0.9094955489614244,
+    "f1_trusted": 0.8532015100563487
+  },
+  "flagged_pct": 9.597197898423818,
+  "agreement_auroc": 0.7673682035234238,
+  "flag_rate_low_agree": 21.961752004935224,
+  "flag_rate_unanimous": 4.695524578136464,
+  "noise_experiment": [
+    {
+      "noise rate": 0.1,
+      "flagged": 1533.0,
+      "true flips": 834.0,
+      "precision": 0.4422,
+      "recall": 0.8125,
+      "f1": 0.5727,
+      "precision@n": 0.6704,
+      "noisy (no cleaning)": 0.8558,
+      "cleaned (flagged removed)": 0.867,
+      "random removal (control)": 0.8499,
+      "oracle (true labels)": 0.8764
+    },
+    {
+      "noise rate": 0.2,
+      "flagged": 2536.5,
+      "true flips": 1619.5,
+      "precision": 0.4957,
+      "recall": 0.7769,
+      "f1": 0.6051,
+      "precision@n": 0.7262,
+      "noisy (no cleaning)": 0.818,
+      "cleaned (flagged removed)": 0.8578,
+      "random removal (control)": 0.8126,
+      "oracle (true labels)": 0.8764
+    },
+    {
+      "noise rate": 0.3,
+      "flagged": 3299.0,
+      "true flips": 2416.0,
+      "precision": 0.5305,
+      "recall": 0.7247,
+      "f1": 0.6125,
+      "precision@n": 0.7276,
+      "noisy (no cleaning)": 0.7695,
+      "cleaned (flagged removed)": 0.8247,
+      "random removal (control)": 0.7619,
+      "oracle (true labels)": 0.8764
+    }
+  ],
+  "cleaning_effect": [
+    {
+      "variant": "baseline",
+      "train size": 11420,
+      "acc": 0.8256,
+      "f1": 0.7596,
+      "acc_trusted": 0.9095,
+      "f1_trusted": 0.8532
+    },
+    {
+      "variant": "remove flagged",
+      "train size": 10324,
+      "acc": 0.8203,
+      "f1": 0.7539,
+      "acc_trusted": 0.9031,
+      "f1_trusted": 0.8423
+    },
+    {
+      "variant": "relabel flagged",
+      "train size": 11420,
+      "acc": 0.8137,
+      "f1": 0.7496,
+      "acc_trusted": 0.8996,
+      "f1_trusted": 0.8391
+    },
+    {
+      "variant": "drop low-agreement",
+      "train size": 10324,
+      "acc": 0.814,
+      "f1": 0.7399,
+      "acc_trusted": 0.8991,
+      "f1_trusted": 0.8346
+    },
+    {
+      "variant": "random removal (mean of 3)",
+      "train size": 10324,
+      "acc": 0.8227,
+      "f1": 0.7553,
+      "acc_trusted": 0.9057,
+      "f1_trusted": 0.8457
+    }
+  ],
+  "bootstrap_vs_baseline_trusted": {
+    "remove flagged": {
+      "diff": -0.006429277942631058,
+      "lo": -0.014342235410484669,
+      "hi": 0.0009891196834817012
+    },
+    "relabel flagged": {
+      "diff": -0.009891196834817012,
+      "lo": -0.019782393669634024,
+      "hi": -0.0004945598417408506
+    },
+    "drop low-agreement": {
+      "diff": -0.010385756676557863,
+      "lo": -0.016815034619188922,
+      "hi": -0.004451038575667656
+    }
+  }
+}

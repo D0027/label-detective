@@ -1,0 +1,4 @@
+noise rate,flagged,true flips,precision,recall,f1,precision@n,noisy (no cleaning),cleaned (flagged removed),random removal (control),oracle (true labels)
+0.1,1533.0,834.0,0.4422,0.8125,0.5727,0.6704,0.8558,0.867,0.8499,0.8764
+0.2,2536.5,1619.5,0.4957,0.7769,0.6051,0.7262,0.818,0.8578,0.8126,0.8764
+0.3,3299.0,2416.0,0.5305,0.7247,0.6125,0.7276,0.7695,0.8247,0.7619,0.8764

@@ -1,0 +1,19 @@
+{
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "seed": 42,
+  "dataset": "crowdflower/twitter-airline-sentiment",
+  "n_train": 11420,
+  "n_test": 2855,
+  "n_trusted_test": 2022,
+  "n_flagged": 1096,
+  "thresholds": {
+    "negative": 0.8326,
+    "neutral": 0.4762,
+    "positive": 0.5557
+  },
+  "models": "word TF-IDF(1-2) + char_wb TF-IDF(2-5), logistic regression, 5-fold out-of-fold probabilities averaged"
+}

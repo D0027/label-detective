@@ -1,0 +1,6 @@
+variant,train size,acc,f1,acc_trusted,f1_trusted
+baseline,11420,0.8256,0.7596,0.9095,0.8532
+remove flagged,10324,0.8203,0.7539,0.9031,0.8423
+relabel flagged,11420,0.8137,0.7496,0.8996,0.8391
+drop low-agreement,10324,0.814,0.7399,0.8991,0.8346
+random removal (mean of 3),10324,0.8227,0.7553,0.9057,0.8457
